@@ -1,5 +1,5 @@
 <script setup>
-  import { ref, reactive, computed} from 'vue'
+  import { ref, computed} from 'vue'
   import groceriesTable from './components/GroceriesTable.vue'
   const producten = ref([
     {product: "rijst", prijs: 1.00, aantal: 0},
@@ -10,5 +10,5 @@
 </script>
 
 <template>
-    <groceriesTable :producten="producten" />
+  <groceriesTable :producten="producten" />
 </template>
