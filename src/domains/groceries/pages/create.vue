@@ -1,9 +1,15 @@
 <script setup>
     import GroceryForm from '../components/GroceryForm.vue'
     import { addGrocery } from '../store'
-    import { useRouter } from 'vue-router'
+    import { useRoute, useRouter } from 'vue-router'
 
-    const nieuwProduct = (product) => {addGrocery(product)}
+    const route = useRoute()
+    const router = useRouter()
+
+    const nieuwProduct = (product) => {
+        addGrocery(product)
+        router.push('/')
+    }
 </script>
 
 <template>
